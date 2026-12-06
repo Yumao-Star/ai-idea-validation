@@ -63,4 +63,5 @@ python scripts/meta_review.py --proposal proposal.md --refs paper1.txt paper2.tx
 
 ## License
 
-未指定。转载/复用方法论内容请注明出处（原视频作者）。
+代码与文档均以 [MIT License](LICENSE) 授权。
+方法论内容整理自原视频（作者：Y歪叫授），转载/复用相关知识内容请注明出处。
